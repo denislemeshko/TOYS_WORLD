@@ -1,0 +1,10 @@
+﻿*.blend1
+*.blend2
+__pycache__/
+*.pyc
+BACKUPS/
+**/RENDERS/
+Thumbs.db
+.env
+CHAPTER_01/BLENDER/*.blend
+!CHAPTER_01/BLENDER/TOYS_WORLD_Chapter_01_v14.blend
